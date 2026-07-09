@@ -10,3 +10,11 @@
   - Setting up the system for Doner Corner Employees -> Register fingerprints for employees.
   - Update Mehmet and walk through time monitoring software.
 ## More time? -> will return to the rest of the weekly todo
+
+
+## Purchase:
+  - 4 burner stove
+  - Toilet Paper Dispenser (dimensions confirmed)
+  - Dough Roller
+  - Spotlight with battery (At least 5-7hr battery life) for Doner after sunset (Engin chef's request)
+  - Label maker?
